@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weapon Drop List</title>
+  <style>
+    body {
+      background: #111;
+      color: #eee;
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #ffcc00;
+    }
+    .tables {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+    }
+    table {
+      width: 48%;
+      border-collapse: collapse;
+      font-size: 15px;
+    }
+    th, td {
+      padding: 8px;
+      text-align: left;
+      border-bottom: 1px solid #444;
+    }
+    th {
+      background: #222;
+    }
+    .very-strong { color: #ff4444; font-weight: bold; }
+    .strong { color: #ff8844; font-weight: bold; }
+    .normal { color: #ffff66; font-weight: bold; }
+    .weak { color: #44ff44; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>🔫 Weapon Drop Chances / Шансы выпадения оружия</h1>
+  <div class="tables">
+    
+    <!-- English Table -->
+    <table>
+      <tr><th>Category</th><th>Weapon</th><th>Damage</th><th>Chance</th></tr>
+
+      <!-- Very Strong -->
+      <tr class="very-strong"><td>Very Strong</td><td>AWP Sniper</td><td>1000</td><td>0.14%</td></tr>
+
+      <!-- Strong -->
+      <tr class="strong"><td>Strong</td><td>AK-47 Rifle</td><td>120</td><td>0.71%</td></tr>
+      <tr class="strong"><td>Strong</td><td>Military Sniper</td><td>150</td><td>0.71%</td></tr>
+      <tr class="strong"><td>Strong</td><td>Pump Shotgun</td><td>60</td><td>0.71%</td></tr>
+      <tr class="strong"><td>Strong</td><td>Silenced SMG</td><td>105</td><td>0.71%</td></tr>
+      <tr class="strong"><td>Strong</td><td>Magnum Pistol</td><td>75</td><td>0.71%</td></tr>
+
+      <!-- Normal -->
+      <tr class="normal"><td>Normal</td><td>Desert Rifle (SCAR-L)</td><td>40</td><td>3.57%</td></tr>
+      <tr class="normal"><td>Normal</td><td>M60 Rifle</td><td>45</td><td>3.57%</td></tr>
+      <tr class="normal"><td>Normal</td><td>Hunting Rifle</td><td>45</td><td>3.57%</td></tr>
+      <tr class="normal"><td>Normal</td><td>Auto Shotgun</td><td>45</td><td>3.57%</td></tr>
+      <tr class="normal"><td>Normal</td><td>Spas Shotgun</td><td>25</td><td>3.57%</td></tr>
+      <tr class="normal"><td>Normal</td><td>MP5 SMG</td><td>30</td><td>3.57%</td></tr>
+      <tr class="normal"><td>Normal</td><td>Pistol</td><td>20</td><td>3.57%</td></tr>
+      <tr class="normal"><td>Normal</td><td>Grenade Launcher</td><td>75</td><td>3.57%</td></tr>
+
+      <!-- Weak -->
+      <tr class="weak"><td>Weak</td><td>M16 Rifle</td><td>20</td><td>14.26%</td></tr>
+      <tr class="weak"><td>Weak</td><td>SG552 Rifle</td><td>20</td><td>14.26%</td></tr>
+      <tr class="weak"><td>Weak</td><td>Scout Sniper</td><td>25</td><td>14.26%</td></tr>
+      <tr class="weak"><td>Weak</td><td>Chrome Shotgun</td><td>10</td><td>14.26%</td></tr>
+      <tr class="weak"><td>Weak</td><td>SMG</td><td>15</td><td>14.26%</td></tr>
+    </table>
+
+    <!-- Russian Table -->
+    <table>
+      <tr><th>Категория</th><th>Оружие</th><th>Урон</th><th>Шанс</th></tr>
+
+      <!-- Very Strong -->
+      <tr class="very-strong"><td>Очень сильное</td><td>AWP Sniper</td><td>1000</td><td>0.14%</td></tr>
+
+      <!-- Strong -->
+      <tr class="strong"><td>Сильное</td><td>AK-47 Rifle</td><td>120</td><td>0.71%</td></tr>
+      <tr class="strong"><td>Сильное</td><td>Military Sniper</td><td>150</td><td>0.71%</td></tr>
+      <tr class="strong"><td>Сильное</td><td>Pump Shotgun</td><td>60</td><td>0.71%</td></tr>
+      <tr class="strong"><td>Сильное</td><td>Silenced SMG</td><td>105</td><td>0.71%</td></tr>
+      <tr class="strong"><td>Сильное</td><td>Magnum Pistol</td><td>75</td><td>0.71%</td></tr>
+
+      <!-- Normal -->
+      <tr class="normal"><td>Нормальное</td><td>Desert Rifle (SCAR-L)</td><td>40</td><td>3.57%</td></tr>
+      <tr class="normal"><td>Нормальное</td><td>M60 Rifle</td><td>45</td><td>3.57%</td></tr>
+      <tr class="normal"><td>Нормальное</td><td>Hunting Rifle</td><td>45</td><td>3.57%</td></tr>
+      <tr class="normal"><td>Нормальное</td><td>Auto Shotgun</td><td>45</td><td>3.57%</td></tr>
+      <tr class="normal"><td>Нормальное</td><td>Spas Shotgun</td><td>25</td><td>3.57%</td></tr>
+      <tr class="normal"><td>Нормальное</td><td>MP5 SMG</td><td>30</td><td>3.57%</td></tr>
+      <tr class="normal"><td>Нормальное</td><td>Pistol</td><td>20</td><td>3.57%</td></tr>
+      <tr class="normal"><td>Нормальное</td><td>Grenade Launcher</td><td>75</td><td>3.57%</td></tr>
+
+      <!-- Weak -->
+      <tr class="weak"><td>Слабое</td><td>M16 Rifle</td><td>20</td><td>14.26%</td></tr>
+      <tr class="weak"><td>Слабое</td><td>SG552 Rifle</td><td>20</td><td>14.26%</td></tr>
+      <tr class="weak"><td>Слабое</td><td>Scout Sniper</td><td>25</td><td>14.26%</td></tr>
+      <tr class="weak"><td>Слабое</td><td>Chrome Shotgun</td><td>10</td><td>14.26%</td></tr>
+      <tr class="weak"><td>Слабое</td><td>SMG</td><td>15</td><td>14.26%</td></tr>
+    </table>
+  </div>
+</body>
+</html>
